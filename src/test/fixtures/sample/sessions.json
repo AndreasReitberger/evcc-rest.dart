@@ -1,0 +1,11 @@
+{
+  "request": {"method": "GET", "path": "/api/sessions", "query": {"year": "2026", "month": "11"}},
+  "response": {
+    "status": 200,
+    "body": [
+      {"id": 1, "created": "2026-11-02T17:01:00+01:00", "finished": "2026-11-02T21:30:00+01:00", "loadpoint": "Garage", "vehicle": "Sample car", "odometer": 12345, "meterStart": 100.5, "meterStop": 118.25, "chargedEnergy": 17.75},
+      {"id": 2, "created": "2026-11-05T08:00:00+01:00", "finished": "0001-01-01T00:00:00Z", "loadpoint": "Garage", "vehicle": "", "odometer": null, "chargedEnergy": 3.1},
+      "not an object"
+    ]
+  }
+}

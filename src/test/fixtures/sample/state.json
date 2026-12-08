@@ -1,0 +1,67 @@
+{
+  "request": {"method": "GET", "path": "/api/state"},
+  "response": {
+    "status": 200,
+    "headers": {"content-type": "application/json"},
+    "body": {
+      "siteTitle": "Sample Home",
+      "version": "0.300.0",
+      "currency": "EUR",
+      "interval": 30,
+      "authDisabled": false,
+      "gridConfigured": true,
+      "grid": {"power": -1250.5, "energy": 4321.2, "powers": [-400, -420, -430.5]},
+      "pv": [
+        {"name": "pv1", "title": "Roof south", "power": 3800},
+        {"name": "pv2", "power": 900}
+      ],
+      "pvPower": 4700,
+      "homePower": 650.25,
+      "battery": {
+        "power": -1200,
+        "soc": 64.5,
+        "capacity": 10,
+        "devices": [
+          {"name": "battery1", "power": -1200, "soc": 64.5, "capacity": 10, "controllable": false}
+        ]
+      },
+      "loadpoints": [
+        {
+          "name": "lp1",
+          "title": "Garage",
+          "mode": "pv",
+          "connected": true,
+          "charging": true,
+          "enabled": true,
+          "chargePower": 1600,
+          "sessionEnergy": 2400,
+          "phasesActive": 1,
+          "limitSoc": 0,
+          "effectiveLimitSoc": 80,
+          "vehicleName": "ev1",
+          "vehicleTitle": "Sample car",
+          "vehicleSoc": 55,
+          "vehicleRange": 210,
+          "chargerFeatureHeating": false,
+          "chargerFeatureIntegratedDevice": false,
+          "futureField": {"anything": true}
+        },
+        {
+          "name": "lp2",
+          "title": "Heat pump",
+          "mode": "turbo",
+          "chargePower": "not a number",
+          "chargerFeatureHeating": true,
+          "chargerFeatureIntegratedDevice": true
+        }
+      ],
+      "vehicles": {
+        "ev1": {"title": "Sample car", "capacity": 58, "minSoc": 20, "limitSoc": 90, "mode": "", "repeatingPlans": null, "planStrategy": {}}
+      },
+      "consumers": [{"name": "sauna", "title": "Sauna", "power": 0}],
+      "tariffGrid": 0.32,
+      "tariffFeedIn": 0.08,
+      "greenShareHome": 1
+    }
+  }
+}

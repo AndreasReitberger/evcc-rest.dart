@@ -1,0 +1,23 @@
+name: evcc_rest
+description: >-
+  Dart client for the REST API of the evcc server (https://evcc.io): system
+  state, loadpoints, vehicles, meters, battery and charging sessions.
+version: 0.0.1
+repository: https://github.com/AndreasReitberger/evcc-rest.dart
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  # HTTP, auth, errors and test fixtures. Git dependency until it is on pub.dev.
+  ar_rest_api_client:
+    git:
+      url: https://github.com/AndreasReitberger/RestApiClient.Dart.git
+      path: src
+      ref: main
+  http: ^1.6.0
+
+dev_dependencies:
+  test: ^1.33.0
+  very_good_analysis: ^11.1.0

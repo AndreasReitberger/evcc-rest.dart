@@ -1,0 +1,4 @@
+{
+  "request": {"method": "GET", "path": "/api/auth/status"},
+  "response": {"status": 200, "headers": {"content-type": "text/plain"}, "body": "false"}
+}
